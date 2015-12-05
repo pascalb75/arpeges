@@ -1,0 +1,17 @@
+﻿ TODO
+ 
+  - ast to grammar
+  - erreur et warning sur la phase ast to grammar
+  - lignes dans les positions
+ 
+AMELIORATION
+ 
+  - erreur et warning sur la phase grammar to parser
+  - erreur et warning sur la phase CST to AST
+  - position dans les grammaires pour les erreur grammar to parser
+
+NEW FUNCTIONS
+
+  - auto suppression (-)
+  - auto concatenation (<=)
+  - fixed cardinality ({4})

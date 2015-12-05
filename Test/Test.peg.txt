@@ -1,0 +1,6 @@
+#test 1
+Grammar <- Espace? (Mot (Espace Mot)*)? Espace? Eof
+Mot <- Char+
+Char <- !Espace .
+Espace <- (' ' / '\t' / '\r\n' / '\r' / '\n')+ 
+Eof <- !.

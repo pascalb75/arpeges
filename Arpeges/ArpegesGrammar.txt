@@ -1,0 +1,36 @@
+# Hierarchical syntax
+Grammar <- Spacing Definition+ EndOfFile
+Definition <- Identifier LeftArrow Expression
+Expression <- Sequence (Slash Sequence)*
+Sequence <- Item* 
+Item <- (And / Not)? Primary (Question / Star / Plus)?
+Primary <- Identifier !LeftArrow
+/ Open Expression Close
+/ Literal / Class / Dot
+# Lexical syntax
+Identifier <- IdentStart IdentCont* Spacing
+IdentStart <- [a-zA-Z_]
+IdentCont <- IdentStart / [0-9]
+Literal <- ['] (!['] Char)* ['] Spacing
+/ ["] (!["] Char)* ["] Spacing
+Class <- '[' (!']' Range)* ']' Spacing
+Range <- Char '-' Char / Char
+Char <- CharEscape / CharUnicode / CharSimple
+CharEscape <- '\\' [nrt'"\[\]\\]
+CharUnicode <- '\\x' [0-9A-Fa-f][0-9A-Fa-f][0-9A-Fa-f][0-9A-Fa-f]
+CharSimple <- !'\\' .
+LeftArrow <- '<-' Spacing
+Slash <- '/' Spacing
+And <- '&' Spacing
+Not <- '!' Spacing
+Question <- '?' Spacing
+Star <- '*' Spacing
+Plus <- '+' Spacing
+Open <- '(' Spacing
+Close <- ')' Spacing
+Dot <- '.' Spacing
+Spacing <- (Space / Comment)*
+Comment <- '#' (!EndOfLine .)* EndOfLine
+Space <- ' ' / '\t' / EndOfLine
+EndOfLine <- '\r\n' / '\n' / '\r'
+EndOfFile <- !.
