@@ -1,4 +1,3 @@
-syntax: glob
-*/Debug/*
-*/Release/*
+Debug/
+Release/
 *.suo
