@@ -103,6 +103,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <Compile Include="Source.cs" />
     <Compile Include="Syntax\SyntaxNode.cs" />
     <Compile Include="Parser\ArpegesParser.cs" />
     <Compile Include="Parser\PredicateParseContext.cs" />
@@ -111,7 +112,6 @@
     <Compile Include="Parser\ParserBuilder.cs" />
     <Compile Include="Parser\Parser.cs" />
     <Compile Include="Parser\SequenceParseNode.cs" />
-    <Compile Include="Parser\Source.cs" />
     <Compile Include="Parser\TerminalParseNode.cs" />
     <Compile Include="Predicate.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
