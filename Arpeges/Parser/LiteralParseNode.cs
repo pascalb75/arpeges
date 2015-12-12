@@ -16,7 +16,7 @@ namespace Arpeges.Parser
                 int length = _text.Length;
                 SyntaxTerminalNode parseTreeTerminal = new SyntaxTerminalNode(
                     source.ReadAndForward(length),
-                    new SourcePosition(position, position + length));
+                    new SourcePosition(position, position + length, source));
                 MatchResult result = new MatchResult();
                 result.AddParseTree(parseTreeTerminal);
                 continuation(result);

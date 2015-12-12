@@ -48,7 +48,7 @@ namespace Arpeges.Parser
                     int position = source.Position;
                     SyntaxTerminalNode parseTreeTerminal = new SyntaxTerminalNode(
                         source.ReadAndForward(1),
-                        new SourcePosition(position, position + 1));
+                        new SourcePosition(position, position + 1, source));
                     MatchResult mresult = new MatchResult();
                     mresult.AddParseTree(parseTreeTerminal);
                     continuation(mresult);

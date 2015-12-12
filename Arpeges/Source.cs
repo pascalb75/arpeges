@@ -2,8 +2,15 @@ using System;
 using System.IO;
 using System.Collections.Generic;
 
-namespace Arpeges.Parser
+// TODO déplacer le fichier
+namespace Arpeges
 {
+    public struct LineDescription
+    {
+        public int lineNumber;
+        public int startPosition;
+    };
+
     /// <summary>
     /// Interface of an object that can be parsed by a Parser instance.
     /// </summary>
@@ -18,6 +25,11 @@ namespace Arpeges.Parser
             get;
             set;
         }
+
+        /// <summary>
+        /// From the position in the source, get the description of the line.
+        /// </summary>
+        public abstract LineDescription LineDescription(int position);
 
         /// <summary>
         /// Check if a character is available next to the current position.

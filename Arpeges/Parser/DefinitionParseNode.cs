@@ -91,7 +91,8 @@ namespace Arpeges.Parser
             {
                 SourcePosition sourcePosition = new SourcePosition(
                     definitionContext.BackTrackPosition,
-                    context.Source.Position);
+                    context.Source.Position,
+                    context.Source);
                 MatchResult matchChildResult = (MatchResult)childResult;
                 SyntaxCompositeNode node = new SyntaxCompositeNode(matchChildResult.ParseTrees, sourcePosition);
                 node.Label = this.Name;
