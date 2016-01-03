@@ -56,9 +56,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Cardinality.cs" />
-    <Compile Include="CharRange.cs" />
     <Compile Include="Collections\ReadAddList.cs" />
+    <Compile Include="Model\Cardinality.cs" />
+    <Compile Include="Model\CharRange.cs" />
+    <Compile Include="Model\Identifier.cs" />
+    <Compile Include="Model\Predicate.cs" />
     <Compile Include="Parser\AndPredicateParseNode.cs" />
     <Compile Include="Parser\AnyCharParseNode.cs" />
     <Compile Include="Parser\CharClassParseNode.cs" />
@@ -84,7 +86,6 @@
     <Compile Include="Model\Definition.cs" />
     <Compile Include="Model\Expression.cs" />
     <Compile Include="Model\Grammar.cs" />
-    <Compile Include="Identifier.cs" />
     <Compile Include="Model\Literal.cs" />
     <Compile Include="Model\ModelElement.cs" />
     <Compile Include="Model\Sequence.cs" />
@@ -95,6 +96,8 @@
     <Compile Include="Parser\ParseContext.cs" />
     <Compile Include="Parser\ParseResult.cs" />
     <Compile Include="Parser\SequenceParseContext.cs" />
+    <Compile Include="Parser\Source.cs" />
+    <Compile Include="Parser\SourcePosition.cs" />
     <Compile Include="Parser\StringSource.cs" />
     <Compile Include="Parser\ZeroOrMoreParseNode.cs" />
     <Compile Include="Parser\ZeroOrOneParseNode.cs" />
@@ -103,7 +106,6 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <Compile Include="Source.cs" />
     <Compile Include="Syntax\SyntaxNode.cs" />
     <Compile Include="Parser\ArpegesParser.cs" />
     <Compile Include="Parser\PredicateParseContext.cs" />
@@ -113,9 +115,7 @@
     <Compile Include="Parser\Parser.cs" />
     <Compile Include="Parser\SequenceParseNode.cs" />
     <Compile Include="Parser\TerminalParseNode.cs" />
-    <Compile Include="Predicate.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="SourcePosition.cs" />
     <Compile Include="Syntax\SyntaxCompositeNode.cs" />
     <Compile Include="Syntax\SyntaxTerminalNode.cs" />
   </ItemGroup>
